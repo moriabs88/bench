@@ -12,7 +12,7 @@ Workload `replay-5044987a8009`. Machine: External Trino 484 replaytest (1w/2n), 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | cluster/default | 365 | 100% | 6.08 | 354 ms [298 ms, 431 ms] | 1.68 s [1.44 s, 1.78 s] | 1.95 s | 589 ms | 2 ms | 5 / 3 | 56% | 65% | 5.54 s | 0 B |
 
-- cluster/default: queued time is 35% of p95 wall time (resource group or memory limits)
+- cluster/default: queries spent 35% of p95 wall time waiting in the queue; execution itself took p95 1.37 s
 
 Resource groups (running and queued from telemetry samples; queries from the query events):
 

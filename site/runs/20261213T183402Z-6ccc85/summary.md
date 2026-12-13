@@ -12,7 +12,7 @@ Workload `replay-415a79b8d8ed`. Machine: External Trino 484 replaytest (1w/2n), 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | cluster/default | 546 | 100% | 5.39 | 32.27 s [30.45 s, 33.47 s] | 41.34 s [41.08 s, 41.93 s] | 42.54 s | 40.50 s | 6 ms | 6 / 274 | 61% | 55% | 11.83 s | 0 B |
 
-- cluster/default: queued time is 98% of p95 wall time (resource group or memory limits); median query took 41.63x its original time
+- cluster/default: queries spent 98% of p95 wall time waiting in the queue; the median query took 41.63x its own original time
 
 Resource groups (running and queued from telemetry samples; queries from the query events):
 
@@ -30,7 +30,7 @@ Resource groups (running and queued from telemetry samples; queries from the que
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | cluster/default | 546 | 100% | 7.22 | 24.57 s [22.64 s, 26.87 s] | 44.01 s [43.55 s, 45.25 s] | 45.91 s | 43.40 s | 18 ms | 6 / 341 | 64% | 68% | 8.63 s | 0 B |
 
-- cluster/default: queued time is 99% of p95 wall time (resource group or memory limits); median query took 34.88x its original time
+- cluster/default: queries spent 99% of p95 wall time waiting in the queue; the median query took 34.88x its own original time
 
 Resource groups (running and queued from telemetry samples; queries from the query events):
 
