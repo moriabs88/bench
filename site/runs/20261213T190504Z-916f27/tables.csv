@@ -1,0 +1,13 @@
+run_id,config_id,level,source,table,label,queries,bytes,rows,read_ms,catalog,schema,share,wall_p95_ms,cache_bytes,storage_bytes,cache_hit_ratio
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.lineitem,cluster/default,121,4243771519,726147015,59037,iceberg,iceberg.tpch_sf1_unpartitioned,0.8183,15464.5,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.orders,cluster/default,120,830184924,180000000,10760,iceberg,iceberg.tpch_sf1_unpartitioned,0.1601,15962.635,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.part,cluster/default,64,62536960,12800000,1792,iceberg,iceberg.tpch_sf1_unpartitioned,0.0121,14279.445,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.supplier,cluster/default,60,29494500,600000,1030,iceberg,iceberg.tpch_sf1_unpartitioned,0.0057,14923.375,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.customer,cluster/default,69,19808589,10350000,2563,iceberg,iceberg.tpch_sf1_unpartitioned,0.0038,16439.36,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,run,iceberg.tpch_sf1_unpartitioned.nation,cluster/default,60,110580,1500,681,iceberg,iceberg.tpch_sf1_unpartitioned,0.0,14923.375,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.lineitem,cluster/default,121,4243771519,726147015,,iceberg,iceberg.tpch_sf1_unpartitioned,0.8183,2159.0,4243771519,0,1.0
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.orders,cluster/default,120,830184924,180000000,,iceberg,iceberg.tpch_sf1_unpartitioned,0.1601,3164.945,830184924,0,1.0
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.part,cluster/default,64,62536960,12800000,,iceberg,iceberg.tpch_sf1_unpartitioned,0.0121,1751.245,62536960,0,1.0
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.supplier,cluster/default,60,29494500,600000,,iceberg,iceberg.tpch_sf1_unpartitioned,0.0057,1211.16,29494500,0,1.0
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.customer,cluster/default,69,19808589,10350000,,iceberg,iceberg.tpch_sf1_unpartitioned,0.0038,3498.3,19808589,0,1.0
+20261213T190504Z-916f27,cluster/default,s1-m1,original,iceberg.tpch_sf1_unpartitioned.nation,cluster/default,60,110580,1500,,iceberg,iceberg.tpch_sf1_unpartitioned,0.0,1211.16,110580,0,1.0

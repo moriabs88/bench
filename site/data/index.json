@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-13T19:13:20+00:00",
+  "repo": "LakeDive/bench",
+  "forge": {
+    "provider": "github",
+    "repo_url": "https://github.com/LakeDive/bench",
+    "new_issue": "https://github.com/LakeDive/bench/issues/new?template=benchmark.yml"
+  },
+  "stats": {
+    "runs": 5,
+    "verified": 5,
+    "community": 0,
+    "community_prs": 0,
+    "queries": 0,
+    "releases": 0
+  },
+  "query_shards": [],
+  "endpoints": {
+    "meta": "data/meta.json",
+    "releases": "data/releases.json",
+    "community": "data/community.json",
+    "runs": "data/runs.json",
+    "queries": "data/queries.json",
+    "queries_shard_template": "data/queries/{benchmark}.json",
+    "query_history_template": "data/query-history/{benchmark}.json",
+    "run_result_template": "runs/{run_id}/result.json",
+    "load_run_template": "runs/{run_id}/load.json",
+    "load_events_template": "runs/{run_id}/events.csv"
+  }
+}

@@ -1,0 +1,6 @@
+run_id,config_id,level,group,label,limits,samples,peak_running,mean_running,peak_queued,mean_queued,time_with_queue,time_at_limit,queries,ok,rejected,cpu_ms,queued_p50_ms,queued_p95_ms,wall_p50_ms,wall_p95_ms
+20261213T190504Z-916f27,cluster/default,s1-m1,global,cluster/default,"{""hardConcurrencyLimit"": 30, ""maxQueued"": 1000, ""schedulingPolicy"": ""FAIR"", ""schedulingWeight"": 1, ""softConcurrencyLimit"": 30, ""softMemoryLimitBytes"": 4058744096}",15,7.0,6.533,85.0,42.6,0.9333,0.0,0,0,0,0,,,,
+20261213T190504Z-916f27,cluster/default,s1-m1,global.adhoc,cluster/default,{},15,2,1.867,25.0,14.333,0.9333,,124,124,0,24993.0,8315.0,12961.0,9843.15,14304.1
+20261213T190504Z-916f27,cluster/default,s1-m1,global.bi,cluster/default,{},15,3,2.733,42.0,19.6,0.8667,,182,182,0,36209.0,8345.0,14337.0,9475.7,15529.06
+20261213T190504Z-916f27,cluster/default,s1-m1,global.etl,cluster/default,{},15,1,0.933,18.0,8.733,0.9333,,59,59,0,12735.0,10840.0,15917.0,12096.2,16858.85
+20261213T190504Z-916f27,cluster/default,s1-m1,global.harness,cluster/default,"{""hardConcurrencyLimit"": 5, ""maxQueued"": 100, ""schedulingPolicy"": ""FAIR"", ""schedulingWeight"": 1, ""softConcurrencyLimit"": 5, ""softMemoryLimitBytes"": 450971566}",15,1.0,1.0,0,0.0,0.0,0.0,0,0,0,0,,,,

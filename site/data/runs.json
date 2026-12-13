@@ -1,0 +1,390 @@
+[
+  {
+    "run_id": "20261213T190504Z-916f27",
+    "name": "per table, cache off",
+    "description": "Alluxio file system cache off",
+    "started_at": "2026-12-13T19:05:04Z",
+    "kind": "replay",
+    "profile": "external-replaytest",
+    "benchmark": "Replay",
+    "benchmark_id": "replay",
+    "scale_factor": "-",
+    "layout": "-",
+    "machine": "External Trino 484 replaytest (1w/2n), http://127.0.0.1:18090",
+    "fingerprint": "f8cf81e0d48d",
+    "queries": 6,
+    "baseline": "cluster/default",
+    "configs": [
+      {
+        "id": "cluster/default",
+        "version": "484",
+        "spec": "external",
+        "layout": null,
+        "variant": "default",
+        "failed": 0
+      }
+    ],
+    "geomean": null,
+    "cpu_ratio": null,
+    "input_ratio": null,
+    "mem_ratio": null,
+    "improvements": 0,
+    "regressions": 0,
+    "plan_changes": 0,
+    "failed": 0,
+    "verified": true,
+    "pr": null,
+    "issue": null,
+    "requested_by": null,
+    "duration_seconds": 84.4,
+    "workload_id": "replay-5044987a8009",
+    "labels": [],
+    "load": {
+      "levels": [
+        {
+          "config_id": "cluster/default",
+          "level": "s1-m1",
+          "users": null,
+          "speed": 1.0,
+          "multiplier": 1,
+          "executions": 365,
+          "qps": 4.9076,
+          "success_rate": 1.0,
+          "p50_ms": 10050.1,
+          "p95_ms": 15524.14,
+          "queued_p95_ms": 14486.0,
+          "peak_running": 6.0,
+          "peak_queued": 84.0,
+          "peak_cpu": 0.5704
+        }
+      ],
+      "users": null,
+      "replay": {
+        "table": "iceberg.audit.trino_events_full",
+        "from": "2026-12-13T19:02:00+00:00",
+        "to": "2026-12-13T19:03:00+00:00",
+        "selected": 365
+      }
+    }
+  },
+  {
+    "run_id": "20261213T190323Z-9e3d0b",
+    "name": "per table, cache on",
+    "description": "Alluxio file system cache on",
+    "started_at": "2026-12-13T19:03:23Z",
+    "kind": "replay",
+    "profile": "external-replaytest",
+    "benchmark": "Replay",
+    "benchmark_id": "replay",
+    "scale_factor": "-",
+    "layout": "-",
+    "machine": "External Trino 484 replaytest (1w/2n), http://127.0.0.1:18090",
+    "fingerprint": "f8cf81e0d48d",
+    "queries": 6,
+    "baseline": "cluster/default",
+    "configs": [
+      {
+        "id": "cluster/default",
+        "version": "484",
+        "spec": "external",
+        "layout": null,
+        "variant": "default",
+        "failed": 0
+      }
+    ],
+    "geomean": null,
+    "cpu_ratio": null,
+    "input_ratio": null,
+    "mem_ratio": null,
+    "improvements": 0,
+    "regressions": 0,
+    "plan_changes": 0,
+    "failed": 0,
+    "verified": true,
+    "pr": null,
+    "issue": null,
+    "requested_by": null,
+    "duration_seconds": 65.2,
+    "workload_id": "replay-5044987a8009",
+    "labels": [],
+    "load": {
+      "levels": [
+        {
+          "config_id": "cluster/default",
+          "level": "s1-m1",
+          "users": null,
+          "speed": 1.0,
+          "multiplier": 1,
+          "executions": 365,
+          "qps": 6.0768,
+          "success_rate": 1.0,
+          "p50_ms": 354.3,
+          "p95_ms": 1678.18,
+          "queued_p95_ms": 588.76,
+          "peak_running": 5.0,
+          "peak_queued": 3.0,
+          "peak_cpu": 0.5558
+        }
+      ],
+      "users": null,
+      "replay": {
+        "table": "iceberg.audit.trino_events_full",
+        "from": "2026-12-13T19:02:00+00:00",
+        "to": "2026-12-13T19:03:00+00:00",
+        "selected": 365
+      }
+    }
+  },
+  {
+    "run_id": "20261213T183816Z-a6749b",
+    "name": "cache off, warm",
+    "description": "Alluxio file system cache off, second run after the restart (warm JVM)",
+    "started_at": "2026-12-13T18:38:16Z",
+    "kind": "replay",
+    "profile": "external-replaytest",
+    "benchmark": "Replay",
+    "benchmark_id": "replay",
+    "scale_factor": "-",
+    "layout": "-",
+    "machine": "External Trino 484 replaytest (1w/2n), http://127.0.0.1:18090",
+    "fingerprint": "f8cf81e0d48d",
+    "queries": 6,
+    "baseline": "cluster/default",
+    "configs": [
+      {
+        "id": "cluster/default",
+        "version": "484",
+        "spec": "external",
+        "layout": null,
+        "variant": "default",
+        "failed": 0
+      }
+    ],
+    "geomean": null,
+    "cpu_ratio": null,
+    "input_ratio": null,
+    "mem_ratio": null,
+    "improvements": 0,
+    "regressions": 0,
+    "plan_changes": 0,
+    "failed": 0,
+    "verified": true,
+    "pr": null,
+    "issue": null,
+    "requested_by": null,
+    "duration_seconds": 147.7,
+    "workload_id": "replay-415a79b8d8ed",
+    "labels": [],
+    "load": {
+      "levels": [
+        {
+          "config_id": "cluster/default",
+          "level": "s1-m1",
+          "users": null,
+          "speed": 1.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 7.7809,
+          "success_rate": 1.0,
+          "p50_ms": 5167.3,
+          "p95_ms": 11073.125,
+          "queued_p95_ms": 10312.5,
+          "peak_running": 6.0,
+          "peak_queued": 77.0,
+          "peak_cpu": 0.6182
+        },
+        {
+          "config_id": "cluster/default",
+          "level": "s2-m1",
+          "users": null,
+          "speed": 2.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 7.6011,
+          "success_rate": 1.0,
+          "p50_ms": 22221.2,
+          "p95_ms": 40199.95,
+          "queued_p95_ms": 39657.5,
+          "peak_running": 6.0,
+          "peak_queued": 323.0,
+          "peak_cpu": 0.6172
+        }
+      ],
+      "users": null,
+      "replay": {
+        "table": "iceberg.audit.trino_events",
+        "from": "2026-12-13T18:22:00+00:00",
+        "to": "2026-12-13T18:23:00+00:00",
+        "selected": 546
+      }
+    }
+  },
+  {
+    "run_id": "20261213T183402Z-6ccc85",
+    "name": "cache off",
+    "description": "Alluxio file system cache off",
+    "started_at": "2026-12-13T18:34:02Z",
+    "kind": "replay",
+    "profile": "external-replaytest",
+    "benchmark": "Replay",
+    "benchmark_id": "replay",
+    "scale_factor": "-",
+    "layout": "-",
+    "machine": "External Trino 484 replaytest (1w/2n), http://127.0.0.1:18090",
+    "fingerprint": "f8cf81e0d48d",
+    "queries": 6,
+    "baseline": "cluster/default",
+    "configs": [
+      {
+        "id": "cluster/default",
+        "version": "484",
+        "spec": "external",
+        "layout": null,
+        "variant": "default",
+        "failed": 0
+      }
+    ],
+    "geomean": null,
+    "cpu_ratio": null,
+    "input_ratio": null,
+    "mem_ratio": null,
+    "improvements": 0,
+    "regressions": 0,
+    "plan_changes": 0,
+    "failed": 0,
+    "verified": true,
+    "pr": null,
+    "issue": null,
+    "requested_by": null,
+    "duration_seconds": 187.7,
+    "workload_id": "replay-415a79b8d8ed",
+    "labels": [],
+    "load": {
+      "levels": [
+        {
+          "config_id": "cluster/default",
+          "level": "s1-m1",
+          "users": null,
+          "speed": 1.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 5.3891,
+          "success_rate": 1.0,
+          "p50_ms": 32267.35,
+          "p95_ms": 41339.975,
+          "queued_p95_ms": 40497.5,
+          "peak_running": 6.0,
+          "peak_queued": 274.0,
+          "peak_cpu": 0.6089
+        },
+        {
+          "config_id": "cluster/default",
+          "level": "s2-m1",
+          "users": null,
+          "speed": 2.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 7.2222,
+          "success_rate": 1.0,
+          "p50_ms": 24572.05,
+          "p95_ms": 44005.025,
+          "queued_p95_ms": 43400.0,
+          "peak_running": 6.0,
+          "peak_queued": 341.0,
+          "peak_cpu": 0.6446
+        }
+      ],
+      "users": null,
+      "replay": {
+        "table": "iceberg.audit.trino_events",
+        "from": "2026-12-13T18:22:00+00:00",
+        "to": "2026-12-13T18:23:00+00:00",
+        "selected": 546
+      }
+    }
+  },
+  {
+    "run_id": "20261213T183016Z-444a6d",
+    "name": "cache on",
+    "description": "Alluxio file system cache on, 2GB per node",
+    "started_at": "2026-12-13T18:30:16Z",
+    "kind": "replay",
+    "profile": "external-replaytest",
+    "benchmark": "Replay",
+    "benchmark_id": "replay",
+    "scale_factor": "-",
+    "layout": "-",
+    "machine": "External Trino 484 replaytest (1w/2n), http://127.0.0.1:18090",
+    "fingerprint": "f8cf81e0d48d",
+    "queries": 6,
+    "baseline": "cluster/default",
+    "configs": [
+      {
+        "id": "cluster/default",
+        "version": "484",
+        "spec": "external",
+        "layout": null,
+        "variant": "default",
+        "failed": 0
+      }
+    ],
+    "geomean": null,
+    "cpu_ratio": null,
+    "input_ratio": null,
+    "mem_ratio": null,
+    "improvements": 0,
+    "regressions": 0,
+    "plan_changes": 0,
+    "failed": 0,
+    "verified": true,
+    "pr": null,
+    "issue": null,
+    "requested_by": null,
+    "duration_seconds": 129.3,
+    "workload_id": "replay-415a79b8d8ed",
+    "labels": [],
+    "load": {
+      "levels": [
+        {
+          "config_id": "cluster/default",
+          "level": "s1-m1",
+          "users": null,
+          "speed": 1.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 8.9817,
+          "success_rate": 1.0,
+          "p50_ms": 531.05,
+          "p95_ms": 1843.0,
+          "queued_p95_ms": 1102.5,
+          "peak_running": 6.0,
+          "peak_queued": 7.0,
+          "peak_cpu": 0.6459
+        },
+        {
+          "config_id": "cluster/default",
+          "level": "s2-m1",
+          "users": null,
+          "speed": 2.0,
+          "multiplier": 1,
+          "executions": 546,
+          "qps": 8.6712,
+          "success_rate": 1.0,
+          "p50_ms": 19095.7,
+          "p95_ms": 32367.7,
+          "queued_p95_ms": 31967.5,
+          "peak_running": 6.0,
+          "peak_queued": 295.0,
+          "peak_cpu": 0.6723
+        }
+      ],
+      "users": null,
+      "replay": {
+        "table": "iceberg.audit.trino_events",
+        "from": "2026-12-13T18:22:00+00:00",
+        "to": "2026-12-13T18:23:00+00:00",
+        "selected": 546
+      }
+    }
+  }
+]
